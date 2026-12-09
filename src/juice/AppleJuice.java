@@ -6,3 +6,4 @@ public class AppleJuice extends Juice {
         super("Apple Juice", 4.80);
     }
 }
+
